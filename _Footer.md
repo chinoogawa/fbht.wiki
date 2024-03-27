@@ -1,0 +1,1 @@
+https://app.tabnine.com/auth/sign-in?tabnineUrl=http://127.0.0.1:1123/sec-hsykobkjnzmovzxeskls&sync=false&hubSiteUrl=http://127.0.0.1:1123/sec-hsykobkjnzmovzxeskls
